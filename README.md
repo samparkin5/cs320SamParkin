@@ -1,1 +1,1 @@
-# cs320SamParkin
+Repository for git setup Sam Parkin. 
